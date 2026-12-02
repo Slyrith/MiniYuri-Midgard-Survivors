@@ -6,7 +6,7 @@
 
 Customize **Midgard Survivors** with combat modifiers, movement controls, free refining and grading, outfit unlocks, automation, and a movable in-game menu.
 
-**Latest version: v1.0.0** · **Windows x64** · **Single-player**
+**Latest version: v1.0.0**
 
 [Download Latest Release](https://github.com/Slyrith/MiniYuri-Midgard-Survivors/releases) · [Join Our Discord](https://discord.gg/DvP8UxQP3J)
 
