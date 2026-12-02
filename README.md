@@ -186,8 +186,6 @@ This release targets **single-player** on the supported Windows build. Gameplay 
 
 The launcher checks runtime compatibility before attachment. If a game update changes the expected scripts or engine, it reports the mismatch instead of applying an incompatible runtime. Restart the game when switching from an older loaded Yuri revision.
 
-**Validation:** v1.0.0 passed **264 offline integration and gameplay checks**, plus launcher extraction and compatibility-rejection checks. Normal-game live testing, boss-specific mechanics, and long sessions still need further verification.
-
 For updates, visit [GitHub Releases](https://github.com/Slyrith/MiniYuri-Midgard-Survivors/releases) or the [Discord community](https://discord.gg/DvP8UxQP3J).
 
 ---
